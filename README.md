@@ -2,6 +2,10 @@
 
 PCB de 4 capas con un microcontrolador STM32F103C8T6, diseñada en KiCad 10 como prueba durante el Grado en Ingeniería Electrónica Industrial. Por Sergio Quesada, abril de 2026.
 
+**Estado:** diseño completo, sin fabricar ni probar todavía.
+
+![Cara superior de la placa, generada a partir de los gerbers](images/placa.png)
+
 ## Características
 
 - **Tamaño:** 51 × 36 mm, con cuatro taladros M2.
